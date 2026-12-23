@@ -17,7 +17,7 @@ jobs:
   build:
     needs: spell-checker
     runs-on: ubuntu-latest
-    container: ghcr.io/cn-docker/hugo:v0.172.4
+    container: ghcr.io/cn-docker/hugo:v0.173.0
     env:
       ENV: development
     steps:
